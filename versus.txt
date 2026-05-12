@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Battle! - Commander</title>
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+      <div class="container">
+    <h1>⚔️ BATTLE ⚔️</h1>
+    <p class="subtitle">FIGHT!</p>
+
+    <div class="game-area" style="display: flex; flex-direction: row; justify-content: center; align-items: center; gap: 30px; width: 100%; min-height: 400px;">
+        
+        <div class="panel" style="width: 350px; min-height: 300px; background-color: #1e293b; border: 2px dashed #60a5fa;">
+            <h2>YOUR TEAM</h2>
+            <div class="fighters-area team-area"></div>
+        </div>
+
+        <div style="font-size: 5em; font-weight: bold; color: #ef4444; text-shadow: 0 4px 10px rgba(0,0,0,0.5);">
+            VS
+        </div>
+
+        <div class="panel" style="width: 350px; min-height: 300px; background-color: #1e293b; border: 2px dashed #ef4444;">
+            <h2>ENEMY TEAM</h2>
+            <div class="fighters-area"></div>
+        </div>
+
+    </div>
+</div>
+        </div>
+
+    </body>
+
+</html>
